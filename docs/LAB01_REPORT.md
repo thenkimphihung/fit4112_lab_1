@@ -1,10 +1,11 @@
 # FIT4112 – Lab 1: Báo cáo ngắn
 
-**Họ tên:** Thèn Kim Phi Hùng 
-**Lớp:** CNTT 18-04
-**Mã sinh viên:** 1871020270
+**Họ tên:** Thèn Kim Phi Hùng  
+**Lớp:** CNTT 18-04  
+**Mã sinh viên:** 1871020270  
 **Dữ liệu:** `transactions_demo.csv`  
-**Link mã nguồn (nếu có):** 
+**Link mã nguồn (nếu có):** https://github.com/thenkimphihung/fit4112_lab_1/tree/lab1_TKPH
+
 ---
 
 ## 1. Làm sạch và tạo giỏ hàng

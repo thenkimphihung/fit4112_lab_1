@@ -1,10 +1,10 @@
 # FIT4112 – Lab 1: Báo cáo ngắn
 
-**Họ tên:** Nguyễn Minh Hùng
+**Họ tên:** Thèn Kim Phi Hùng
 **Lớp:** CNTT 18-04  
-**Mã sinh viên:** 1871020271 
+**Mã sinh viên:** 1871020270
 **Dữ liệu:** `transactions_demo.csv`  
-**Link mã nguồn (nếu có):** https://github.com/FIT-18-04/fit4112-lab01-1871020271
+**Link mã nguồn (nếu có):** https://github.com/FIT-18-04/fit4112-lab01-1871020270
 
 ---
 
